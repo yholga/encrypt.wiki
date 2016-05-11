@@ -1,1 +1,1 @@
-CC BY NC SA 4.0
+All code and documentation here is licenced under Creative Commons Attribution Non-commercial Share Alike 4.0.(CC BY NC SA 4.0). See [here.](http://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
